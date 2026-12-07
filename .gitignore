@@ -1,0 +1,17 @@
+# Mandatory backup & local working files (do not commit)
+bak*/
+work/
+tools/
+fonts/
+__pycache__/
+*.pyc
+
+# Nintendo Switch keys, firmware & archives
+*.keys
+prod.keys
+title.keys
+*.nca
+*.nsp
+*.xci
+*.zip
+*.7z
